@@ -119,6 +119,52 @@ footer {
     padding: 15px;
 }
 
+#temaButonu {
+    margin: 15px;
+    background-color: #67568c;
+    color: white;
+}
+
+/* Karanlık mod */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode section {
+    background-color: #242424;
+}
+
+body.dark-mode .card {
+    background-color: #383838;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #ffffff;
+}
+
+body.dark-mode a {
+    color: #b8c7ff;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #333333;
+    color: white;
+    border-color: #999999;
+}
+
+body.dark-mode :focus-visible {
+    outline-color: #b8c7ff;
+}
+
 @media (max-width: 600px) {
     .cards {
         flex-direction: column;
@@ -136,70 +182,5 @@ footer {
         padding: 10px;
     }
 }
-body.dark-mode {
-    background-color: #121212;
-    color: #f5f5f5;
-}
 
-.dark-mode header,
-.dark-mode footer {
-    background-color: #1e1e1e;
-    color: #ffffff;
-}
 
-.dark-mode section,
-.dark-mode .card {
-    background-color: #242424;
-    color: #f5f5f5;
-}
-
-.dark-mode h1,
-.dark-mode h2,
-.dark-mode h3 {
-    color: #ffffff;
-}
-
-.dark-mode a {
-    color: #b8c7ff;
-}
-
-.dark-mode input,
-.dark-mode textarea {
-    background-color: #333333;
-    color: #ffffff;
-    border: 1px solid #777777;
-}
-
-#temaButonu {
-    padding: 10px 20px;
-    margin: 15px 0;
-    border: none;
-    border-radius: 8px;
-    background-color: #67568c;
-    color: white;
-    cursor: pointer;
-}
-body.dark-mode {
-    background: #121212 !important;
-    color: white !important;
-}
-
-body.dark-mode header,
-body.dark-mode footer,
-body.dark-mode main,
-body.dark-mode section,
-body.dark-mode article,
-body.dark-mode .cards,
-body.dark-mode .card {
-    background: #242424 !important;
-    color: white !important;
-}
-
-body.dark-mode h1,
-body.dark-mode h2,
-body.dark-mode h3,
-body.dark-mode p,
-body.dark-mode li,
-body.dark-mode label {
-    color: white !important;
-}
