@@ -4,6 +4,8 @@ const temaButonu = document.getElementById("temaButonu");
 let karanlikMod = false;
 
 function temaDegistir() {
+    if (!temaButonu) return;
+
     karanlikMod = !karanlikMod;
 
     if (karanlikMod) {
@@ -15,8 +17,9 @@ function temaDegistir() {
     }
 }
 
-temaButonu.addEventListener("click", temaDegistir);
-
+if (temaButonu) {
+    temaButonu.addEventListener("click", temaDegistir);
+}
 
 const form = document.getElementById("iletisimFormu");
 const sonuc = document.getElementById("formSonuc");
@@ -24,27 +27,40 @@ const sonuc = document.getElementById("formSonuc");
 function formDogrula(event) {
     event.preventDefault();
 
-    const isim = document.getElementById("isim").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const mesaj = document.getElementById("mesaj").value.trim();
+    if (!sonuc) return;
 
-    const emailKontrol = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const isimEl = document.getElementById("isim");
+    const emailEl = document.getElementById("email");
+    const mesajEl = document.getElementById("mesaj");
 
-    sonuc.className = "hata";
+    if (!isimEl || !emailEl || !mesajEl) return;
 
-    if (isim === "" || email === "" || mesaj === "") {
+    const isim = isimEl.value.trim();
+    const email = emailEl.value.trim();
+    const mesaj = mesajEl.value.trim();
+
+    const emailKontrol = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+    sonuc.classList.remove("basarili");
+    sonuc.classList.add("hata");
+
+    if (!isim || !email || !mesaj) {
         sonuc.textContent = "Lütfen bütün alanları doldurunuz.";
+    } else if (isim.length > 100 || email.length > 254 || mesaj.length > 2000) {
+        sonuc.textContent = "Girdi uzunluğu izin verilen sınırı aşıyor.";
     } else if (!emailKontrol.test(email)) {
         sonuc.textContent = "Lütfen geçerli bir e-posta adresi giriniz.";
     } else {
-        sonuc.className = "basarili";
+        sonuc.classList.remove("hata");
+        sonuc.classList.add("basarili");
         sonuc.textContent = "Form başarıyla doğrulandı. Bilgileriniz kaydedilmedi veya gönderilmedi.";
         form.reset();
     }
 }
 
-form.addEventListener("submit", formDogrula);
-
+if (form) {
+    form.addEventListener("submit", formDogrula);
+}
 
 const alintilar = [
     "Kendine zaman tanı.",
@@ -60,6 +76,8 @@ const alinti = document.getElementById("alinti");
 let sonAlinti = 0;
 
 function yeniAlinti() {
+    if (!alinti) return;
+
     let rastgele = Math.floor(Math.random() * alintilar.length);
 
     if (rastgele === sonAlinti) {
@@ -70,4 +88,6 @@ function yeniAlinti() {
     sonAlinti = rastgele;
 }
 
-alintiButonu.addEventListener("click", yeniAlinti);
+if (alintiButonu) {
+    alintiButonu.addEventListener("click", yeniAlinti);
+}
