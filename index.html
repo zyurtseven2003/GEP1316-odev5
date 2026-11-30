@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeynep Yurtseven | Kişisel Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Zeynep Yurtseven</h1>
+        <p>Psikoloji Öğrencisi</p>
+
+        <nav aria-label="Ana menü">
+            <a href="#hakkimda">Hakkımda</a>
+            <a href="#projeler">Projelerim</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hakkimda">
+            <h2>Hakkımda</h2>
+            <img src="gorsel.svg" alt="Psikolojiyi temsil eden Psi sembolü" width="150">
+
+            <p>Bahçeşehir Üniversitesi Psikoloji Bölümü 4. sınıf öğrencisiyim. İnsan davranışlarını anlamaya ve psikoloji alanında kendimi geliştirmeye ilgi duyuyorum.</p>
+
+            <h3>İlgi Alanlarım</h3>
+            <ul>
+                <li>Klinik psikoloji</li>
+                <li>Psikopatoloji</li>
+                <li>Psikolojik değerlendirme</li>
+            </ul>
+
+            <h3>Mesleki Deneyimim</h3>
+            <p>Lape Hastanesi'nde staj yaparak klinik psikoloji alanında gözlem ve deneyim kazanma fırsatı buldum.</p>
+        </section>
+
+        <section id="projeler">
+            <h2>Projelerim</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Psikoloji Atölyesi Planlayıcısı</h3>
+                    <p>Psikoloji atölyelerinin katılımcı ve etkinlik planlamasını kolaylaştıran bir Python projesi.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Psikolojik Ölçek Hesaplayıcısı</h3>
+                    <p>Psikolojik ölçek puanlarının hesaplanmasına yönelik bir kodlama projesi.</p>
+                    <a href="https://github.com/zyurtseven2003/psikolojik-olcek-hesaplayici">Projeyi incele</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2>İletişim</h2>
+            <p>Bu form örnek amaçlıdır ve mesaj göndermez.</p>
+
+            <form>
+                <label for="isim">Ad Soyad</label>
+                <input type="text" id="isim" name="isim" required>
+
+                <label for="email">E-posta</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mesaj">Mesajınız</label>
+                <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+
+                <button type="button">Gönder</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Zeynep Yurtseven | Kişisel Portfolyo</p>
+    </footer>
+
+</body>
+</html>
