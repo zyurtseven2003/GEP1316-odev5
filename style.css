@@ -136,3 +136,46 @@ footer {
         padding: 10px;
     }
 }
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+.dark-mode section,
+.dark-mode .card {
+    background-color: #242424;
+    color: #f5f5f5;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3 {
+    color: #ffffff;
+}
+
+.dark-mode a {
+    color: #b8c7ff;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #777777;
+}
+
+#temaButonu {
+    padding: 10px 20px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #67568c;
+    color: white;
+    cursor: pointer;
+}
