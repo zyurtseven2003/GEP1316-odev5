@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="94" fill="#ded3c5"/>
+    <circle cx="100" cy="100" r="83" fill="none" stroke="#705b4d" stroke-width="1.5"/>
+    <text x="100" y="135" text-anchor="middle" font-family="Georgia" font-size="110" fill="#705b4d">Ψ</text>
+</svg>
