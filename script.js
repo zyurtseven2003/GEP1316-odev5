@@ -2,7 +2,7 @@
 
 const temaButonu = document.getElementById("temaButonu");
 let karanlikMod = false;
-
+butona basınca aydınlık ve karanlık mod arasında gecis yapar
 function temaDegistir() {
     if (!temaButonu) return;
 
@@ -23,7 +23,7 @@ if (temaButonu) {
 
 const form = document.getElementById("iletisimFormu");
 const sonuc = document.getElementById("formSonuc");
-
+Formdaki boş alanları, karakter sınırlarını ve e-posta adresinin geçerliliğini kontrol eder.
 function formDogrula(event) {
     event.preventDefault();
 
@@ -74,7 +74,7 @@ const alintiButonu = document.getElementById("alintiButonu");
 const alinti = document.getElementById("alinti");
 
 let sonAlinti = 0;
-
+Rastgele bir motivasyon sözü seçer ve aynı sözün art arda gösterilmesini engeller.
 function yeniAlinti() {
     if (!alinti) return;
 
