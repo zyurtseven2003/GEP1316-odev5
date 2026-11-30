@@ -1,122 +1,98 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zeynep Yurtseven | Kişisel Portfolyo</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="script.js?v=6" defer></script>
 </head>
 <body>
 
-    <header>
-        <h1>Zeynep Yurtseven</h1>
-        <p>Psikoloji Öğrencisi</p>
-        <button type="button" id="temaButonu">
-    Karanlık Moda Geç
-</button>
+<header>
+    <h1>Zeynep Yurtseven</h1>
+    <p>Psikoloji Öğrencisi</p>
 
-        <nav aria-label="Ana menü">
-            <a href="#hakkimda">Hakkımda</a>
-            <a href="#projeler">Projelerim</a>
-            <a href="#iletisim">İletişim</a>
-        </nav>
-    </header>
+    <button type="button" id="temaButonu">
+        Karanlık Moda Geç
+    </button>
 
-    <main>
-        <section id="hakkimda">
-            <h2>Hakkımda</h2>
-            <img src="gorsel.svg" alt="Psikolojiyi temsil eden Psi sembolü" width="150">
+    <nav aria-label="Ana menü">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#projeler">Projelerim</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+</header>
 
-            <p>Bahçeşehir Üniversitesi Psikoloji Bölümü 4. sınıf öğrencisiyim. İnsan davranışlarını anlamaya ve psikoloji alanında kendimi geliştirmeye ilgi duyuyorum.</p>
+<main>
+    <section id="hakkimda">
+        <h2>Hakkımda</h2>
+        <img src="gorsel.svg" alt="Psikoloji sembolü" width="150">
 
-            <h3>İlgi Alanlarım</h3>
-            <ul>
-                <li>Klinik psikoloji</li>
-                <li>Psikopatoloji</li>
-                <li>Psikolojik değerlendirme</li>
-            </ul>
+        <p>Bahçeşehir Üniversitesi Psikoloji Bölümü 4. sınıf öğrencisiyim. İnsan davranışlarını anlamaya ve psikoloji alanında kendimi geliştirmeye ilgi duyuyorum.</p>
 
-            <h3>Mesleki Deneyimim</h3>
-            <p>Lape Hastanesi'nde staj yaparak klinik psikoloji alanında gözlem ve deneyim kazanma fırsatı buldum.</p>
-        </section>
+        <h3>İlgi Alanlarım</h3>
+        <ul>
+            <li>Klinik psikoloji</li>
+            <li>Psikopatoloji</li>
+            <li>Psikolojik değerlendirme</li>
+        </ul>
 
-        <section id="projeler">
-            <h2>Projelerim</h2>
+        <h3>Mesleki Deneyimim</h3>
+        <p>Lape Hastanesi'nde staj yaparak klinik psikoloji alanında gözlem ve deneyim kazanma fırsatı buldum.</p>
+    </section>
 
-            <div class="cards">
-                <article class="card">
-                    <h3>Psikoloji Atölyesi Planlayıcısı</h3>
-                    <p>Psikoloji atölyelerinin katılımcı ve etkinlik planlamasını kolaylaştıran bir Python projesi.</p>
-                </article>
+    <section id="projeler">
+        <h2>Projelerim</h2>
 
-                <article class="card">
-                    <h3>Psikolojik Ölçek Hesaplayıcısı</h3>
-                    <p>Psikolojik ölçek puanlarının hesaplanmasına yönelik bir kodlama projesi.</p>
-                    <a href="https://github.com/zyurtseven2003/psikolojik-olcek-hesaplayici">Projeyi incele</a>
-                </article>
-            </div>
-        </section>
+        <div class="cards">
+            <article class="card">
+                <h3>Psikoloji Atölyesi Planlayıcısı</h3>
+                <p>Psikoloji atölyelerinin katılımcı ve etkinlik planlamasını kolaylaştıran bir Python projesi.</p>
+            </article>
 
-        <section id="iletisim">
-            <h2>İletişim</h2>
-            <p>Bu form örnek amaçlıdır ve mesaj göndermez.</p>
+            <article class="card">
+                <h3>Psikolojik Ölçek Hesaplayıcısı</h3>
+                <p>Psikolojik ölçek puanlarının hesaplanmasına yönelik bir kodlama projesi.</p>
+                <a href="https://github.com/zyurtseven2003/psikolojik-olcek-hesaplayici">Projeyi incele</a>
+            </article>
+        </div>
+    </section>
 
-            <form>
-                <label for="isim">Ad Soyad</label>
-                <input type="text" id="isim" name="isim" required>
+    <section>
+        <h2>Günün Motivasyon Sözü</h2>
+        <p id="alinti" aria-live="polite">Kendine zaman tanı.</p>
+        <button type="button" id="alintiButonu">
+            Yeni Motivasyon Sözü
+        </button>
+    </section>
 
-                <label for="email">E-posta</label>
-                <input type="email" id="email" name="email" required>
+    <section id="iletisim">
+        <h2>İletişim</h2>
 
-                <label for="mesaj">Mesajınız</label>
-                <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+        <p>Bu form eğitim amaçlıdır. Girilen bilgiler kaydedilmez ve herhangi bir sunucuya gönderilmez. Lütfen gerçek kişisel bilgilerinizi kullanmayınız.</p>
 
-                <button type="button">Gönder</button>
-            </form>
-        </section>
-    </main>
+        <form id="iletisimFormu" novalidate>
+            <label for="isim">Ad Soyad</label>
+            <input type="text" id="isim" required>
 
-    <footer>
-        <p>© 2026 Zeynep Yurtseven | Kişisel Portfolyo</p>
-    </footer>
-const temaButonu = document.getElementById("temaButonu");
+            <label for="email">E-posta</label>
+            <input type="email" id="email" required>
 
-let karanlikMod = false;
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" rows="5" required></textarea>
 
-// Sayfanın renklerini seçilen temaya göre değiştirir.
-function temaDegistir() {
-    karanlikMod = !karanlikMod;
+            <button type="submit">Gönder</button>
 
-    document.body.style.backgroundColor =
-        karanlikMod ? "#121212" : "#faf7f2";
+            <p id="formSonuc" role="status"></p>
+        </form>
+    </section>
+</main>
 
-    document.body.style.color =
-        karanlikMod ? "white" : "#40352e";
+<footer>
+    <p>© 2026 Zeynep Yurtseven | Kişisel Portfolyo</p>
+</footer>
 
-    document.querySelectorAll("header, footer").forEach(function(el) {
-        el.style.backgroundColor =
-            karanlikMod ? "#1e1e1e" : "#705b4d";
-    });
-
-    document.querySelectorAll("section").forEach(function(el) {
-        el.style.backgroundColor =
-            karanlikMod ? "#242424" : "white";
-    });
-
-    document.querySelectorAll(".card").forEach(function(el) {
-        el.style.backgroundColor =
-            karanlikMod ? "#383838" : "#eee5da";
-    });
-
-    document.querySelectorAll("h2, h3, .card a").forEach(function(el) {
-        el.style.color =
-            karanlikMod ? "white" : "#705b4d";
-    });
-
-    temaButonu.textContent =
-        karanlikMod ? "Aydınlık Moda Geç" : "Karanlık Moda Geç";
-}
-
-temaButonu.addEventListener("click", temaDegistir);
 </body>
 </html>
